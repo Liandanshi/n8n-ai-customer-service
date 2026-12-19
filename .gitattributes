@@ -1,0 +1,4 @@
+# 关闭换行归一化：保证 clone 出来的文件与 README §10 的 SHA-256 逐字节一致。
+# 包内混用 LF（工作流 JSON、代码、README）与 CRLF（Windows 下生成、带 BOM 的 CSV，便于 Excel 直接打开），
+# 一旦被 git 自动转换，复现核对就会对不上，所以这里整体禁用转换。
+* -text

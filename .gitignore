@@ -1,0 +1,8 @@
+# 系统杂物,与模板内容无关
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# 本地跑出来的结果不要提交进仓库(表名由工作流的落盘节点生成)
+客户咨询处理记录_*.csv
